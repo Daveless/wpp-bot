@@ -1,0 +1,29 @@
+2026/04/27-15:58:38.956 d76f8 Reusing MANIFEST /Users/david.rojas/Documents/API/whatsapp-service/.wwebjs_auth/session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/27-15:58:38.962 d76f8 Recovering log #369
+2026/04/27-15:58:38.974 d76f8 Reusing old log /Users/david.rojas/Documents/API/whatsapp-service/.wwebjs_auth/session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/000369.log 
+2026/04/27-15:59:01.055 d76f8 Level-0 table #382: started
+2026/04/27-15:59:01.063 d76f8 Level-0 table #382: 493691 bytes OK
+2026/04/27-15:59:01.067 d76f8 Delete type=0 #369
+2026/04/27-15:59:01.069 d76f8 Manual compaction at level-0 from '\x004\x00\x00\x00' @ 72057594037927935 : 1 .. '\x005\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/04/27-15:59:01.085 d7704 Compacting 1@1 + 9@2 files
+2026/04/27-15:59:01.115 d7704 Generated table #383@1: 72956 keys, 2252808 bytes
+2026/04/27-15:59:01.142 d7704 Generated table #384@1: 14942 keys, 2167633 bytes
+2026/04/27-15:59:01.160 d7704 Generated table #385@1: 1980 keys, 2141072 bytes
+2026/04/27-15:59:01.198 d7704 Generated table #386@1: 13287 keys, 2194690 bytes
+2026/04/27-15:59:01.230 d7704 Generated table #387@1: 23047 keys, 2222228 bytes
+2026/04/27-15:59:01.249 d7704 Generated table #388@1: 20308 keys, 2145258 bytes
+2026/04/27-15:59:01.282 d7704 Generated table #389@1: 101575 keys, 2251396 bytes
+2026/04/27-15:59:01.316 d7704 Generated table #390@1: 101141 keys, 2251863 bytes
+2026/04/27-15:59:01.321 d7704 Generated table #391@1: 6408 keys, 148640 bytes
+2026/04/27-15:59:01.321 d7704 Compacted 1@1 + 9@2 files => 17775588 bytes
+2026/04/27-15:59:01.323 d7704 compacted to: files[ 0 0 9 0 0 0 0 ]
+2026/04/27-15:59:01.325 d7704 Delete type=2 #377
+2026/04/27-15:59:01.325 d7704 Delete type=2 #376
+2026/04/27-15:59:01.325 d7704 Delete type=2 #374
+2026/04/27-15:59:01.325 d7704 Delete type=2 #375
+2026/04/27-15:59:01.325 d7704 Delete type=2 #371
+2026/04/27-15:59:01.325 d7704 Delete type=2 #372
+2026/04/27-15:59:01.325 d7704 Delete type=2 #373
+2026/04/27-15:59:01.325 d7704 Delete type=2 #382
+2026/04/27-15:59:01.325 d7704 Delete type=2 #378
+2026/04/27-15:59:01.325 d7704 Delete type=2 #379
