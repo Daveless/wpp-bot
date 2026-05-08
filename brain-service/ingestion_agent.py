@@ -27,7 +27,7 @@ GEMINI_API_KEY      = os.getenv("GEMINI_API_KEY")
 WHATSAPP_SERVICE_URL = os.getenv("WHATSAPP_SERVICE_URL", "http://localhost:3000")
 ADMIN_NUMBER        = os.getenv("ADMIN_NUMBER", "593993272165")
 
-llm = ChatGoogleGenerativeAI(model="gemini-1.5-flash-latest", google_api_key=GEMINI_API_KEY)
+llm = ChatGoogleGenerativeAI(model="models/gemini-flash-latest", google_api_key=GEMINI_API_KEY)
 
 # ─── Estado del grafo de ingesta ───────────────────────────────────────────────
 class IngestionState(TypedDict):

@@ -1,54 +1,33 @@
-2026/04/27-16:15:31.807 e000a Reusing MANIFEST /Users/david.rojas/Documents/API/whatsapp-service/.wwebjs_auth/session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
-2026/04/27-16:15:31.808 e000a Recovering log #381
-2026/04/27-16:15:31.814 e000a Reusing old log /Users/david.rojas/Documents/API/whatsapp-service/.wwebjs_auth/session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/000381.log 
-2026/04/27-16:15:53.861 e001a Level-0 table #394: started
-2026/04/27-16:15:53.870 e001a Level-0 table #394: 413160 bytes OK
-2026/04/27-16:15:53.879 e001a Delete type=0 #381
-2026/04/27-16:15:53.879 e001a Manual compaction at level-0 from '\x005\x00\x00\x00' @ 72057594037927935 : 1 .. '\x006\x00\x00\x00' @ 0 : 0; will stop at (end)
-2026/04/27-16:15:54.675 e001a Compacting 1@1 + 9@2 files
-2026/04/27-16:15:54.715 e001a Generated table #395@1: 74415 keys, 2254606 bytes
-2026/04/27-16:15:54.733 e001a Generated table #396@1: 15245 keys, 2168961 bytes
-2026/04/27-16:15:54.741 e001a Generated table #397@1: 1958 keys, 2140630 bytes
-2026/04/27-16:15:54.759 e001a Generated table #398@1: 12886 keys, 2192174 bytes
-2026/04/27-16:15:54.789 e001a Generated table #399@1: 22682 keys, 2224969 bytes
-2026/04/27-16:15:54.812 e001a Generated table #400@1: 20294 keys, 2148245 bytes
-2026/04/27-16:15:54.855 e001a Generated table #401@1: 101704 keys, 2253807 bytes
-2026/04/27-16:15:54.894 e001a Generated table #402@1: 101149 keys, 2252412 bytes
-2026/04/27-16:15:54.901 e001a Generated table #403@1: 7110 keys, 164963 bytes
-2026/04/27-16:15:54.901 e001a Compacted 1@1 + 9@2 files => 17800767 bytes
-2026/04/27-16:15:54.903 e001a compacted to: files[ 0 0 9 0 0 0 0 ]
-2026/04/27-16:15:54.905 e001a Delete type=2 #388
-2026/04/27-16:15:54.905 e001a Delete type=2 #389
-2026/04/27-16:15:54.905 e001a Delete type=2 #394
-2026/04/27-16:15:54.905 e001a Delete type=2 #383
-2026/04/27-16:15:54.905 e001a Delete type=2 #387
-2026/04/27-16:15:54.905 e001a Delete type=2 #386
-2026/04/27-16:15:54.905 e001a Delete type=2 #384
-2026/04/27-16:15:54.905 e001a Delete type=2 #390
-2026/04/27-16:15:54.905 e001a Delete type=2 #391
-2026/04/27-16:15:54.905 e001a Delete type=2 #385
-2026/04/27-16:45:28.259 e000a Level-0 table #405: started
-2026/04/27-16:45:28.284 e000a Level-0 table #405: 1265702 bytes OK
-2026/04/27-16:45:28.288 e000a Delete type=0 #393
-2026/04/27-16:46:12.286 e0019 Compacting 1@1 + 9@2 files
-2026/04/27-16:46:12.317 e0019 Generated table #406@1: 77394 keys, 2259555 bytes
-2026/04/27-16:46:12.333 e0019 Generated table #407@1: 16862 keys, 2169205 bytes
-2026/04/27-16:46:12.342 e0019 Generated table #408@1: 1917 keys, 2141296 bytes
-2026/04/27-16:46:12.358 e0019 Generated table #409@1: 11550 keys, 2183445 bytes
-2026/04/27-16:46:12.385 e0019 Generated table #410@1: 23030 keys, 2232773 bytes
-2026/04/27-16:46:12.401 e0019 Generated table #411@1: 13406 keys, 2138361 bytes
-2026/04/27-16:46:12.429 e0019 Generated table #412@1: 102343 keys, 2253050 bytes
-2026/04/27-16:46:12.458 e0019 Generated table #413@1: 101104 keys, 2250780 bytes
-2026/04/27-16:46:12.466 e0019 Generated table #414@1: 16544 keys, 376759 bytes
-2026/04/27-16:46:12.466 e0019 Compacted 1@1 + 9@2 files => 18005224 bytes
-2026/04/27-16:46:12.467 e0019 compacted to: files[ 0 0 9 0 0 0 0 ]
-2026/04/27-16:46:12.468 e0019 Delete type=2 #405
-2026/04/27-16:46:12.468 e0019 Delete type=2 #403
-2026/04/27-16:46:12.468 e0019 Delete type=2 #402
-2026/04/27-16:46:12.468 e0019 Delete type=2 #399
-2026/04/27-16:46:12.468 e0019 Delete type=2 #400
-2026/04/27-16:46:12.468 e0019 Delete type=2 #401
-2026/04/27-16:46:12.468 e0019 Delete type=2 #398
-2026/04/27-16:46:12.468 e0019 Delete type=2 #395
-2026/04/27-16:46:12.468 e0019 Delete type=2 #396
-2026/04/27-16:46:12.468 e0019 Delete type=2 #397
+2026/05/08-12:32:21.165 4aca1 Reusing MANIFEST /Users/david.rojas/Documents/API/whatsapp-service/.wwebjs_auth/session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/05/08-12:32:21.176 4aca1 Recovering log #286
+2026/05/08-12:32:21.207 4aca1 Reusing old log /Users/david.rojas/Documents/API/whatsapp-service/.wwebjs_auth/session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/000286.log 
+2026/05/08-12:32:43.431 4aca1 Level-0 table #297: started
+2026/05/08-12:32:43.451 4aca1 Level-0 table #297: 1066446 bytes OK
+2026/05/08-12:32:43.459 4aca1 Delete type=0 #286
+2026/05/08-12:32:43.460 4aca1 Manual compaction at level-0 from '\x00\x1b\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x1c\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/05/08-12:32:43.477 4aca3 Compacting 1@1 + 12@2 files
+2026/05/08-12:32:43.521 4aca3 Generated table #298@1: 50617 keys, 2232851 bytes
+2026/05/08-12:32:43.538 4aca3 Generated table #299@1: 2323 keys, 2147787 bytes
+2026/05/08-12:32:43.559 4aca3 Generated table #300@1: 2255 keys, 2146203 bytes
+2026/05/08-12:32:43.618 4aca3 Generated table #301@1: 19949 keys, 2228224 bytes
+2026/05/08-12:32:43.637 4aca3 Generated table #302@1: 14026 keys, 2186693 bytes
+2026/05/08-12:32:43.667 4aca3 Generated table #303@1: 4481 keys, 2118850 bytes
+2026/05/08-12:32:43.692 4aca3 Generated table #304@1: 48891 keys, 2182822 bytes
+2026/05/08-12:32:43.730 4aca3 Generated table #305@1: 102836 keys, 2253180 bytes
+2026/05/08-12:32:43.763 4aca3 Generated table #306@1: 102203 keys, 2253320 bytes
+2026/05/08-12:32:43.780 4aca3 Generated table #307@1: 43930 keys, 938639 bytes
+2026/05/08-12:32:43.780 4aca3 Compacted 1@1 + 12@2 files => 20688569 bytes
+2026/05/08-12:32:43.782 4aca3 compacted to: files[ 0 0 10 0 0 0 0 ]
+2026/05/08-12:32:43.783 4aca3 Delete type=2 #275
+2026/05/08-12:32:43.783 4aca3 Delete type=2 #288
+2026/05/08-12:32:43.783 4aca3 Delete type=2 #277
+2026/05/08-12:32:43.783 4aca3 Delete type=2 #276
+2026/05/08-12:32:43.783 4aca3 Delete type=2 #289
+2026/05/08-12:32:43.783 4aca3 Delete type=2 #297
+2026/05/08-12:32:43.783 4aca3 Delete type=2 #294
+2026/05/08-12:32:43.783 4aca3 Delete type=2 #290
+2026/05/08-12:32:43.783 4aca3 Delete type=2 #291
+2026/05/08-12:32:43.783 4aca3 Delete type=2 #285
+2026/05/08-12:32:43.783 4aca3 Delete type=2 #293
+2026/05/08-12:32:43.783 4aca3 Delete type=2 #278
+2026/05/08-12:32:43.783 4aca3 Delete type=2 #292

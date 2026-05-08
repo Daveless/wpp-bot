@@ -18,7 +18,7 @@ ADMIN_NUMBER = os.getenv("ADMIN_NUMBER", "593993272165")
 from datetime import date
 
 # Inicializamos el modelo
-llm = ChatGoogleGenerativeAI(model="gemini-1.5-flash-latest", google_api_key=GEMINI_API_KEY)
+llm = ChatGoogleGenerativeAI(model="models/gemini-flash-latest", google_api_key=GEMINI_API_KEY)
 
 # Estado del agente
 class AgentState(TypedDict):

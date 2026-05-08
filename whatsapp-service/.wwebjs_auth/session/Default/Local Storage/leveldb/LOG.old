@@ -1,3 +1,3 @@
-2026/04/27-15:58:38.306 d776c Reusing MANIFEST /Users/david.rojas/Documents/API/whatsapp-service/.wwebjs_auth/session/Default/Local Storage/leveldb/MANIFEST-000001
-2026/04/27-15:58:38.312 d776c Recovering log #4
-2026/04/27-15:58:38.313 d776c Reusing old log /Users/david.rojas/Documents/API/whatsapp-service/.wwebjs_auth/session/Default/Local Storage/leveldb/000004.log 
+2026/05/08-11:20:19.800 23b81 Reusing MANIFEST /Users/david.rojas/Documents/API/whatsapp-service/.wwebjs_auth/session/Default/Local Storage/leveldb/MANIFEST-000001
+2026/05/08-11:20:19.804 23b81 Recovering log #3
+2026/05/08-11:20:19.804 23b81 Reusing old log /Users/david.rojas/Documents/API/whatsapp-service/.wwebjs_auth/session/Default/Local Storage/leveldb/000003.log 
